@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Survey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Survey</h2>
+
+  <form id="surveyForm">
+    <label>"តើវេទិកាប្រព័ន្ធផ្សព្វផ្សាយសង្គមដូចជា Facebook, Instagram, TikTok និងផ្សេងៗទៀតគួរតែត្រូវបានហាមឃាត់សម្រាប់កុមារអាយុពី 1 ដល់ 10 ឆ្នាំនៅក្នុងប្រទេសកម្ពុជាដែរឬទេ🤔?"</label><br>
+    <textarea id="answer" placeholder="សូមបញ្ចូលមតិរបស់អ្នក"></textarea>
+<button onclick="submitSurvey()" >Submit</button>
+  </form>
+</div>
+<!-- Thank You Popup -->
+<div id="popup" class="popup">
+  <div class="popup-box">
+    <h2>🎉 Thank You!</h2>
+    <p>Your response has been submitted.</p>
+    <button oneclick=" showThankyou ()">Submit</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

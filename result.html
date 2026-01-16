@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Survey Results</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Survey Results (Admin)</h2>
+
+  <table border="1" width="100%">
+    <tr>
+      
+      <th>Answer</th>
+    </tr>
+    <tbody id="table"></tbody>
+  </table>
+  
+</div>
+
+<script>
+  let data = JSON.parse(localStorage.getItem("surveyData")) || [];
+data.push(answer);
+localStorage.setItem("surveyData", JSON.stringify(data));       
+
+  // 🔐 Admin Password
+  let password = prompt("Enter admin password:");
+
+  if (password !== "13122007") {
+    document.body.innerHTML = "<h2>Access Denied</h2>";
+  } else {
+    let data = JSON.parse(localStorage.getItem("surveyData")) || [];
+    let table = document.getElementById("table");
+
+    data.forEach((item, index) => {
+      let row = table.insertRow();
+      row.innerHTML = `
+        <td>${index + 1}</td>
+        <td>${item}</td>
+      `;
+    });
+  }
+</script>
+
+</body>
+</html>
